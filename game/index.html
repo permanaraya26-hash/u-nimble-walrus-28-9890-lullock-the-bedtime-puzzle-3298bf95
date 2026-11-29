@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #141b33;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #stage {
+    position: relative;
+    line-height: 0;
+  }
+  canvas {
+    display: block;
+    background: #141b33;
+    touch-action: none;
+  }
+  #begin {
+    position: absolute;
+    left: 50%;
+    top: 74%;
+    transform: translate(-50%, -50%);
+    font: italic 20px Georgia, serif;
+    color: #f4e8c0;
+    background: rgba(20, 27, 51, 0.55);
+    border: 1px solid rgba(244, 232, 192, 0.55);
+    border-radius: 999px;
+    padding: 12px 34px;
+    cursor: pointer;
+    letter-spacing: 0.04em;
+  }
+  #begin:hover {
+    background: rgba(244, 232, 192, 0.16);
+  }
+  #begin.hidden {
+    display: none;
+  }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="night" width="1280" height="800"></canvas>
+    <button id="begin" type="button">Begin</button>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
